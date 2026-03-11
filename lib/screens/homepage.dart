@@ -51,7 +51,7 @@ class _HomePageState extends State<HomePage> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const Text(
-                "Hello, User 👋",
+                "Hello, User! 👋",
                 style: TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.bold,
